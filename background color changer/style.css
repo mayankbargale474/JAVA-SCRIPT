@@ -1,0 +1,67 @@
+/* Smooth background color transition */
+body {
+    transition: background-color 0.5s ease-in-out;
+}
+
+/* Center everything properly */
+#parent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 100px;
+}
+
+/* Button hover effect */
+#parent button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.4);
+    opacity: 0.9;
+}
+
+/* Button active (click) effect */
+#parent button:active {
+    transform: scale(0.95);
+}
+
+/* Add smooth animation to buttons */
+#parent button {
+    transition: 
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        opacity 0.2s ease;
+}
+
+/* Glow effect on hover (color based) */
+#red:hover {
+    box-shadow: 0 0 20px red;
+}
+
+#blue:hover {
+    box-shadow: 0 0 20px blue;
+}
+
+#orange:hover {
+    box-shadow: 0 0 20px orange;
+}
+
+#pink:hover {
+    box-shadow: 0 0 20px pink;
+}
+
+#green:hover {
+    box-shadow: 0 0 20px rgb(1, 145, 1);
+}
+
+/* Responsive design for mobile */
+@media (max-width: 600px) {
+    #parent {
+        flex-direction: column;
+    }
+
+    #parent button {
+        width: 200px;
+        font-size: 18px;
+    }
+}
